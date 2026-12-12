@@ -3,7 +3,6 @@ import {
   CreateDateColumn,
   DeleteDateColumn,
   Entity,
-  ManyToMany,
   OneToMany,
   PrimaryGeneratedColumn,
   UpdateDateColumn,
@@ -11,8 +10,6 @@ import {
 import { BookmarksEntity } from "../bookmarks-module/bookmarks.entity.js";
 import { ConversationParticipantEntity } from "../conversations-module/entity/conversation-participants.entity.js";
 import { MessageEntity } from "../message-module/entity/message.entity.js";
-import { ProjectEntity } from "../project-module/project.entity.js";
-import { WorkedHoursEntity } from "../worked-hours-module/worked-hours.entity.js";
 import { WorkspaceMembersEntity } from "../workspace-module/entity/workspace-members.entity.js";
 import { PinnedMessagEntity } from "../pinned-message-module/pinned-message.entity.js";
 
@@ -67,14 +64,6 @@ export class UserEntity {
 
   @DeleteDateColumn()
   deleted_at!: Date;
-
-  @ManyToMany("project", "users", {
-    cascade: true,
-  })
-  projects!: ProjectEntity[];
-
-  @OneToMany("worked-hours", "user", { cascade: true })
-  worked_hours!: WorkedHoursEntity[];
 
   @OneToMany("workspace-members", "user", {
     cascade: true,

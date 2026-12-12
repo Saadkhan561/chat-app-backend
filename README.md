@@ -1,6 +1,6 @@
 # Chat Software Backend
 
-A TypeScript-based backend application for a chat software with real-time communication, user authentication, and project/workspace management features.
+A TypeScript-based backend application for a chat software with real-time communication, user authentication, and workspace management features.
 
 ## Tech Stack
 - **Framework**: Express.js
@@ -11,7 +11,7 @@ A TypeScript-based backend application for a chat software with real-time commun
 - **Authentication**: JWT + bcrypt
 - **Email Service**: Nodemailer
 
-## Project Structure
+## Source layout
 ```
 src/
 ├── config/               # Configuration files (data-source.ts for TypeORM)
@@ -28,9 +28,7 @@ src/
 │   ├── mail-module.ts/   # Email service
 │   ├── message-module/   # Chat messages
 │   ├── pinned-message-module/ # Pinned messages
-│   ├── project-module/   # Project management
 │   ├── user-module/      # User management
-│   ├── worked-hours-module/ # Worked hours tracking
 │   └── workspace-module/ # Workspace management
 ├── shared/               # Shared utilities
 ├── sockets/              # Socket.io handlers

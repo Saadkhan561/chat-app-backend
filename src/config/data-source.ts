@@ -1,8 +1,6 @@
 import "reflect-metadata";
 import { DataSource } from "typeorm";
 import "dotenv/config";
-import { WorkedHoursEntity } from "../modules/worked-hours-module/worked-hours.entity.js";
-import { ProjectEntity } from "../modules/project-module/project.entity.js";
 import { ConversationEntity } from "../modules/conversations-module/entity/conversations.entity.js";
 import { MessageEntity } from "../modules/message-module/entity/message.entity.js";
 import { ConversationParticipantEntity } from "../modules/conversations-module/entity/conversation-participants.entity.js";
@@ -32,10 +30,8 @@ export const AppDataSource = new DataSource({
 
   entities: [
     UserEntity,
-    WorkedHoursEntity,
     WorkspaceEntity,
     WorkspaceMembersEntity,
-    ProjectEntity,
     ConversationEntity,
     MessageEntity,
     AttachmentEntity,
@@ -46,6 +42,6 @@ export const AppDataSource = new DataSource({
   // migrations: ["src/migrations/**/*.{ts,js}"],
   migrations: [path.join(__dirname, "../migrations/*.{js,ts}")],
 
-  synchronize: true,
+  synchronize: false,
   logging: true,
 });

@@ -5,8 +5,6 @@ import swaggerUi from "swagger-ui-express";
 
 // Route imports
 import "./modules/auth-module/auth.docs.js";
-import "./modules/project-module/project.docs.js";
-import "./modules/worked-hours-module/worked-hours.docs.js";
 import "./modules/conversations-module/conversations.docs.js";
 import "./modules/message-module/message.docs.js";
 import "./modules/bookmarks-module/bookmarks.docs.js";

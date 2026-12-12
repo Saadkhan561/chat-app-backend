@@ -1,7 +1,5 @@
 import { Router } from "express";
 import authRoutes from "./modules/auth-module/auth.route.js";
-import projectRoutes from "./modules/project-module/project.route.js";
-import workedHoursRoutes from "./modules/worked-hours-module/worked-hours.route.js";
 import conversationRoutes from "./modules/conversations-module/conversations.route.js";
 import messageRoutes from "./modules/message-module/message.route.js";
 import bookmarksRoutes from "./modules/bookmarks-module/bookmarks.route.js";
@@ -14,8 +12,6 @@ const router = Router();
 router.use("/workspace", authMiddleware, workspaceRoutes);
 router.use("/auth", authRoutes);
 router.use("/users", authMiddleware, userRoutes);
-router.use("/projects", authMiddleware, projectRoutes);
-router.use("/worked-hours", authMiddleware, workedHoursRoutes);
 router.use("/conversations", authMiddleware, conversationRoutes);
 router.use("/message", authMiddleware, messageRoutes);
 router.use("/bookmarks", authMiddleware, bookmarksRoutes);
